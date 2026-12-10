@@ -1,0 +1,8 @@
+address,sale_date,sale_price,sqft,beds,baths,property_type,latitude,longitude,neighborhood,renovation_grade,source
+Demo Comp A (SYNTHETIC),2026-11-10,270000,1450,3,2,row house,39.2915,-76.6116,Demo Baltimore,Full,Synthetic
+Demo Comp B (SYNTHETIC),2026-10-10,285000,1550,3,2,row house,39.2926,-76.6128,Demo Baltimore,Full,Synthetic
+Demo Comp C (SYNTHETIC),2026-09-10,295000,1600,4,2.5,row house,39.2889,-76.6090,Demo Baltimore,Premium,Synthetic
+Demo Comp D (SYNTHETIC),2026-08-10,265000,1480,3,1.5,row house,39.2936,-76.6108,Demo Baltimore,Moderate,Synthetic
+Demo Comp E (SYNTHETIC),2026-07-10,278000,1520,3,2,row house,39.2878,-76.6140,Demo Baltimore,Full,Synthetic
+Demo Comp F (SYNTHETIC),2026-06-10,260000,1400,3,2,row house,39.2948,-76.6160,Demo Baltimore,Moderate,Synthetic
+Demo Comp G (SYNTHETIC),2026-05-10,288000,1580,4,2,row house,39.2868,-76.6080,Demo Baltimore,Premium,Synthetic
